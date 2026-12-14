@@ -1,0 +1,50 @@
+erDiagram
+    CUSTOMERS ||--o{ BOOKINGS : makes
+    ROOMS ||--o{ BOOKINGS : reserved_for
+    STAFF o|--o{ BOOKINGS : handles
+    ROOM_TYPES ||--o{ ROOMS : categorizes
+    BOOKINGS ||--o{ PAYMENTS : has
+
+    CUSTOMERS {
+        int customer_id PK
+        varchar first_name
+        varchar last_name
+        varchar email UK
+        varchar phone_number
+    }
+    ROOM_TYPES {
+        int type_id PK
+        varchar type_name UK
+        decimal price_per_night
+        varchar description
+    }
+    ROOMS {
+        int room_id PK
+        varchar room_number UK
+        int type_id FK
+        varchar room_status
+    }
+    STAFF {
+        int staff_id PK
+        varchar first_name
+        varchar last_name
+        varchar job_title
+    }
+    BOOKINGS {
+        int booking_id PK
+        int customer_id FK
+        int room_id FK
+        int staff_id FK
+        date check_in
+        date check_out
+        varchar booking_status
+        timestamp created_at
+    }
+    PAYMENTS {
+        int payment_id PK
+        int booking_id FK
+        decimal amount
+        date payment_date
+        varchar payment_method
+        varchar payment_status
+    }
