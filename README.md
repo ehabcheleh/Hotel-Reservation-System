@@ -39,3 +39,7 @@ If you're using DBeaver, connect to your MySQL/MariaDB server, open each SQL fil
 - The sample data uses fictional names and contact details.
 - The database uses constraints to prevent invalid references and check some basic values.
 - The query file covers the main SQL operations required for the assignment, including `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `JOIN`, and aggregate functions.
+
+# Video Demonstration
+
+## Video Demonstration Link: (https://1drv.ms/v/c/992506a9feb22885/IQArgTJzebZxRZb9qNRg9vQwAQtuHXOUQ9OOSugbNLuT9Sw)
